@@ -1,0 +1,8 @@
+# 本地临时 / 录屏源文件
+*.mp4.bak
+raw-*.png
+shot-*.png
+.tree_captures/
+node_modules/
+.DS_Store
+Thumbs.db
