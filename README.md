@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🎄 冬夜星光 · 3D 圣诞树
+# 🎄 Snowy Night · 3D Christmas Tree
 
-**Snowy Night 3D Christmas Tree** — 一个单文件、零构建、可交互的 WebGL 圣诞场景。<br/>
-物理冷杉 / 雪松林 / 木屋 / 雪地星闪 / 昼夜循环 / 内置八音盒《Jingle Bells》/ 六机位电影运镜。
+**A single-file, zero-build, interactive WebGL Christmas scene.**<br/>
+Procedural fir trees / cedar forest / log cabin / sparkling snow / day-night cycle / built-in music box (*Jingle Bells*) / six cinematic camera moves.
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-在线试玩-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://xia3179679755-ui.github.io/3d-christmas-tree-webgl/)
-[![Single File](https://img.shields.io/badge/单文件-170_KB-0b7285?style=for-the-badge&logo=html5&logoColor=white)](index.html)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-try_it-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://xia3179679755-ui.github.io/3d-christmas-tree-webgl/)
+[![Single File](https://img.shields.io/badge/single_file-170_KB-0b7285?style=for-the-badge&logo=html5&logoColor=white)](index.html)
 [![Three.js](https://img.shields.io/badge/Three.js-r170-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![WebGL](https://img.shields.io/badge/WebGL-2.0-990000?style=for-the-badge&logo=webgl&logoColor=white)](#)
 
@@ -14,10 +14,11 @@
 [![Last Commit](https://img.shields.io/github/last-commit/xia3179679755-ui/3d-christmas-tree-webgl?style=flat-square&color=informational)](https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/commits)
 [![Repo Size](https://img.shields.io/github/repo-size/xia3179679755-ui/3d-christmas-tree-webgl?style=flat-square&color=blueviolet)](https://github.com/xia3179679755-ui/3d-christmas-tree-webgl)
 [![Stars](https://img.shields.io/github/stars/xia3179679755-ui/3d-christmas-tree-webgl?style=flat-square&color=yellow)](https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/stargazers)
-[![Forks](https://img.shields.io/github/forks/xia3179679755-ui/3d-christmas-tree-webgl?style=flat-square&color=orange)](https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/network/members)
 [![Issues](https://img.shields.io/github/issues/xia3179679755-ui/3d-christmas-tree-webgl?style=flat-square&color=red)](https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/issues)
 [![Pages](https://img.shields.io/badge/GitHub%20Pages-deployed-2ea44f?style=flat-square&logo=githubpages&logoColor=white)](https://xia3179679755-ui.github.io/3d-christmas-tree-webgl/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/pulls)
+
+**English** · [简体中文](README.zh-CN.md)
 
 </div>
 
@@ -25,27 +26,27 @@
 
 <div align="center">
 
-![冬夜全景](docs/preview/night-panorama.jpg)
+![Night panorama](docs/preview/night-panorama.jpg)
 
-<sub>▲ 全景雪夜 · 实机录屏截帧（3840×2158 原片）</sub>
+<sub>▲ Panoramic snowy night · frame captured from a real screen recording (3840×2158 source)</sub>
 
 </div>
 
-## ✨ 效果展示
+## ✨ Gallery
 
-> 以下画面全部来自 [demo 录屏](docs/preview/demo.mp4) 的真实截帧，没有任何后期合成。
+> Every frame below is a genuine capture from the [demo recording](docs/preview/demo.mp4). Nothing is composited in post.
 
-| 全景雪夜 / 雾光 | 温雪山坡（白天） |
+| Panoramic night / fog light | Warm snow slope (day) |
 | :---: | :---: |
 | ![night](docs/preview/night-panorama.jpg) | ![day](docs/preview/day-panorama.jpg) |
-| **远眺木屋** | **仰望星顶** |
+| **Cabin from afar** | **Looking up at the star** |
 | ![cabin](docs/preview/night-cabin.jpg) | ![star](docs/preview/night-star.jpg) |
-| **针叶特写** | **礼物与路灯** |
+| **Needle close-up** | **Gifts and street lamp** |
 | ![needles](docs/preview/needles.jpg) | ![gifts](docs/preview/gifts.jpg) |
 
 <div align="center">
 
-**▶ 25 秒完整录屏（4K 源，压至 1600p）**
+**▶ Full 25-second recording (4K source, downscaled to 1600p)**
 
 https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/blob/main/docs/preview/demo.mp4
 
@@ -53,79 +54,80 @@ https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/blob/main/docs/previ
 
 </div>
 
-## 🎬 一键体验
+## 🎬 Try it in one click
 
-| 方式 | 操作 |
+| Way | How |
 | :--- | :--- |
-| **在线** | 打开 <https://xia3179679755-ui.github.io/3d-christmas-tree-webgl/> |
-| **本地** | 下载 [`index.html`](index.html)，双击即可；无需 Node、无需构建、无需联网安装依赖 |
-| **嵌入** | `<iframe src="index.html" width="100%" height="600" frameborder="0"></iframe>` |
+| **Online** | Open <https://xia3179679755-ui.github.io/3d-christmas-tree-webgl/> |
+| **Local** | Download [`index.html`](index.html) and double-click it; no Node, no build, no dependencies to install |
+| **Embed** | `<iframe src="index.html" width="100%" height="600" frameborder="0"></iframe>` |
 
-> Three.js 走 CDN importmap 加载，可加 `?cdn=fastly` / `?cdn=gcore` / `?cdn=unpkg` / `?cdn=jsdelivr` 切换镜像线路。
+> Three.js loads through a CDN importmap. Append `?cdn=fastly` / `?cdn=gcore` / `?cdn=unpkg` / `?cdn=jsdelivr` to switch mirrors.
 
-## 🕹 交互与快捷键
+## 🕹 Controls and shortcuts
 
-| 按键 | 功能 |
+| Key | Action |
 | :---: | :--- |
-| `H` | 隐藏 / 呼出界面按钮（纯净截图模式） |
-| `B` | 开关八音盒音乐 |
-| `F` | 切换全屏 |
-| 鼠标拖拽 / 滚轮 | 环绕旋转、拉近拉远（OrbitControls，带阻尼） |
-| 右上角 ⚙ | 控制面板：机位预设、音乐、雪量、星点、曝光、积雪、辉光、时间轴 |
+| `H` | Hide / show UI buttons (clean screenshot mode) |
+| `B` | Toggle the music box |
+| `F` | Toggle fullscreen |
+| Drag / wheel | Orbit and dolly (OrbitControls with damping) |
+| ⚙ top right | Control panel: camera presets, music, snow amount, stars, exposure, snow cover, bloom, timeline |
 
-## 🌨 功能清单
+## 🌨 Feature list
 
-### 场景与建模
-- **物理冷杉**：程序化生成的针叶几何（三棱折叠针簇 + 木质新梢），主树与林间树共用同一套针叶生成器，分 `hero` / `outer` / `forest` 三种规格。
-- **雪松林**：环绕式冷杉林 + 远景山脊剪影，视线层次分明。
-- **林间木屋**：原木墙体、屋顶积雪、暖光窗、门廊提灯、烟囱与炊烟。
-- **地面细节**：雪地起伏地形、栅栏、石堆、踏雪脚印、礼物盒、糖果杖、铃铛挂饰、路灯与小提灯。
+### Scene and modelling
+- **Procedural firs**: generated needle geometry (folded three-sided needle clusters plus woody shoot tips). The hero tree and forest trees share one needle generator with `hero` / `outer` / `forest` scales.
+- **Cedar forest**: a surrounding fir belt plus distant ridge silhouettes, giving clear depth layering.
+- **Log cabin**: timber walls, snow-laden roof, lit windows, porch lantern, chimney with rising smoke.
+- **Ground detail**: undulating snow terrain, fences, stone piles, footprints, gift boxes, candy canes, bell ornaments, street lamps and small lanterns.
 
-### 材质与着色
-- `onBeforeCompile` 注入的**针叶积雪着色器**：按世界法线与朝向混合霜雪，非贴图假雪。
-- **雪地星闪 sparkle shader**：世界坐标网格哈希 + 视角相关的 glint 相位，近处闪烁、远处淡出。
-- PMREM 生成的**冬季环境光探针**（冷调全景反射），金属球与镀金铃铛反射真实。
-- ACES Filmic 色调映射 + `UnrealBloomPass` 辉光，夜景灯光自然溢光。
+### Materials and shading
+- **Needle snow shader** injected via `onBeforeCompile`: frost mixes in by world normal and facing direction — real shading, not a decal.
+- **Snow sparkle shader**: world-coordinate grid hash plus view-dependent glint phase, twinkling near and fading far.
+- **Winter environment probe** generated with PMREM (cool panoramic reflection) so metal spheres and gilded bells reflect convincingly.
+- ACES Filmic tone mapping plus `UnrealBloomPass` bloom, giving night lighting a natural spill.
 
-### 动态系统
-- **昼夜交替**：24 小时时间轴，可手动拖动，也可跟随本地时间实时同步或自动循环；光强、曝光、窗光、树内灯、辉光随时刻联动。
-- **夜间流星雨 / 环绕流星拖尾**：独立光源流星，带拖尾与冷光晕。
-- **动态雪光**：飘雪 + 地面反射光斑联动。
-- **提灯摇曳**：火光频率抖动（flicker），暖光在雪面扩散。
-- **自动慢旋**：相机闲置时自动缓速环绕，鼠标介入即暂停。
+### Dynamic systems
+- **Day-night cycle**: 24-hour timeline, draggable, optionally synced to local time or looping automatically. Light intensity, exposure, window glow, in-tree lights and bloom all track the hour.
+- **Night meteor shower / orbiting meteor trails**: meteors with their own light source, trails and cool halos.
+- **Dynamic snow light**: falling snow coupled with reflected light patches on the ground.
+- **Lantern sway**: fire flicker at varying frequency, warm light spreading across the snow.
+- **Auto slow orbit**: the camera drifts once idle and pauses the moment the mouse intervenes.
 
-### 音频
-- **内置八音盒合成器**：纯 WebAudio 程序化合成《Jingle Bells》，木质共鸣箱带通滤波 + 分解和弦，**零外部音频文件依赖**（同目录存在 `bgm.mp3` 时自动优先播放）。
+### Audio
+- **Built-in music box synth**: *Jingle Bells* synthesised procedurally with pure WebAudio — wooden resonance through a band-pass filter plus arpeggiated chords. **No external audio files.** (If a `bgm.mp3` sits beside `index.html`, it takes priority.)
 
-### 其他
-- 6 组**电影级机位预设**，切换用三次缓动（easeInOutCubic）做运镜过渡。
-- 全参数实时调节（雪量 / 星点 / 曝光 / 积雪 / 星闪 / 辉光 / 变速 / 音量），无重载。
-- 响应式全屏 canvas，DPR 自适应（上限 2×），实时 FPS 显示。
+### Also
+- Six **cinematic camera presets** with `easeInOutCubic` transitions.
+- Every parameter adjustable live (snow, stars, exposure, snow cover, sparkle, bloom, speed, volume) with no reload.
+- Responsive fullscreen canvas, adaptive DPR (capped at 2×), live FPS readout.
 
-## 🚀 技术栈
+## 🚀 Stack
 
-| 层 | 选型 |
+| Layer | Choice |
 | :--- | :--- |
-| 渲染 | Three.js r170（WebGL2 / ESM importmap） |
-| 后期 | EffectComposer + RenderPass + UnrealBloomPass + OutputPass |
-| 材质 | MeshStandardMaterial + 自定义 `onBeforeCompile` 着色器注入 |
-| 环境光 | PMREMGenerator 程序化环境探针 |
-| 音频 | WebAudio API（OscillatorNode + BiquadFilter + GainNode 编排） |
-| 交互 | OrbitControls + 原生 DOM 控制面板 |
-| 构建 | **无**。单个 `index.html`，双击即跑 |
+| Rendering | Three.js r170 (WebGL2 / ESM importmap) |
+| Post-processing | EffectComposer + RenderPass + UnrealBloomPass + OutputPass |
+| Materials | MeshStandardMaterial + custom `onBeforeCompile` shader injection |
+| Environment | PMREMGenerator procedural probe |
+| Audio | WebAudio API (OscillatorNode + BiquadFilter + GainNode) |
+| Interaction | OrbitControls + native DOM control panel |
+| Build | **None.** One `index.html`, double-click to run |
 
-## 📁 目录结构
+## 📁 Layout
 
 ```text
 3d-christmas-tree-webgl/
-├── index.html                 # 完整场景（单文件，约 170 KB）
-├── README.md
+├── index.html                 # complete scene (single file, ~170 KB)
+├── README.md                  # English (this file)
+├── README.zh-CN.md            # 简体中文
 ├── LICENSE
 ├── .gitignore
 └── docs/
-    └── preview/               # README 展示素材
-        ├── demo.mp4           # 25 秒录屏（1600p）
-        ├── demo.gif           # 循环动图（约 6 MB）
+    └── preview/               # showcase assets
+        ├── demo.mp4           # 25-second recording (1600p)
+        ├── demo.gif           # looping animation (~6 MB)
         ├── poster.jpg
         ├── night-panorama.jpg
         ├── day-panorama.jpg
@@ -135,26 +137,26 @@ https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/blob/main/docs/previ
         └── gifts.jpg
 ```
 
-## 🎛 自定义
+## 🎛 Customising
 
-| 想改什么 | 改哪里 |
+| Want to change | Where |
 | :--- | :--- |
-| 相机机位 | `setupUIAndControls()` 里的 `this.presets` 六组 `pos` / `target` |
-| 背景音乐 | 放一个 `bgm.mp3` 到 `index.html` 同目录自动优先播放；或改 `JingleBellsMusicBoxSynth` 的 `melody` 谱表 |
-| 默认雪量 / 星点 / 曝光 | HTML 里 `sl-snow-level` / `sl-star-prominence` / `sl-exposure` 的 `value` |
-| 昼夜节奏 | `updateDayNightState()` 中的 `dayNightLightFactor` 曲线 |
-| CDN 镜像 | 顶部 `cdnMap` 对象 |
+| Camera positions | the six `pos` / `target` entries in `this.presets` inside `setupUIAndControls()` |
+| Background music | drop a `bgm.mp3` next to `index.html` for priority playback, or edit the `melody` table in `JingleBellsMusicBoxSynth` |
+| Default snow / stars / exposure | the `value` attributes of `sl-snow-level` / `sl-star-prominence` / `sl-exposure` in the HTML |
+| Day-night pacing | the `dayNightLightFactor` curve in `updateDayNightState()` |
+| CDN mirror | the `cdnMap` object at the top |
 
-## ⚠️ 性能说明
+## ⚠️ Performance notes
 
-- 场景为全程序化几何 + 大量针叶三角形，**中低端集显建议下调分辨率或关闭辉光**。
-- 移动端可跑，首次生成几何需要 1–3 秒（页面有加载遮罩）。
-- 参考：RTX 级独显 3840×2158 约 160 FPS；集显 1080p 建议关闭 Bloom。
+- The scene is fully procedural geometry with a lot of needle triangles. **On mid-range or integrated GPUs, lower the resolution or turn bloom off.**
+- It runs on mobile, but first-time geometry generation takes 1–3 seconds (a loading overlay covers it).
+- Reference: an RTX-class discrete GPU reaches about 160 FPS at 3840×2158; on integrated graphics at 1080p, disable bloom.
 
 ## 📄 License
 
 [MIT](LICENSE) © 2026 Lily Sterling
 
 <div align="center">
-<sub>如果这棵树给你的冬天添了一点光，欢迎点个 ⭐ Star。</sub>
+<sub>If this tree added a little light to your winter, a ⭐ Star is welcome.</sub>
 </div>
