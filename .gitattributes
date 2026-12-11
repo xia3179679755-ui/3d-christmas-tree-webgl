@@ -1,4 +1,7 @@
-# 语言统计规则：本仓库是零构建的单文件 WebGL 场景。
-# index.html 内含 HTML/CSS/GLSL/ES Module，作为一体化产物，HTML 即主语言。
+# GitHub linguist 语言统计规则
+#
+# 本仓库是零构建的单文件 WebGL 场景，index.html 即全部交付物。
+# HTML 就是正确的主语言，显式声明以保证稳定。
 
-index.html          linguist-language=HTML
+index.html              linguist-detectable=true linguist-language=HTML
+docs/**                 linguist-detectable=false
