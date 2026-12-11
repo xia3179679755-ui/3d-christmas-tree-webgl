@@ -103,6 +103,23 @@ https://github.com/xia3179679755-ui/3d-christmas-tree-webgl/blob/main/docs/previ
 - Every parameter adjustable live (snow, stars, exposure, snow cover, sparkle, bloom, speed, volume) with no reload.
 - Responsive fullscreen canvas, adaptive DPR (capped at 2×), live FPS readout.
 
+## Languages and why each one
+
+Two languages, one file, no build step.
+
+| Language | What it owns | Why this language |
+|---|---|---|
+| **JavaScript** (ES Module) | The entire scene: procedural fir generation, needle and snow shaders, day-night state machine, camera presets, WebAudio music-box synthesis, OrbitControls wiring. | The browser executes only JavaScript natively, and this project has no build step — what you read is what runs. Everything that must react to a clock tick, a mouse drag or a slider lives here. |
+| **GLSL** | Per-pixel and per-vertex work: the needle-snow blend injected via `onBeforeCompile`, the snow sparkle grid hash, the star glow, the street-lamp halos. | Frost accumulation is a per-fragment decision that depends on world normal and view direction. That is thousands of independent evaluations per frame — a job only the GPU can do, described in the pipeline's single shading language. |
+| **HTML + CSS** | Fullscreen canvas, the gear panel, the slider stack, responsive layout, the loading overlay. | Declarative markup gives the control panel real focus order and semantics without hand-written event plumbing; CSS owns every responsive rule and transition. |
+| **Three.js** (r170, via CDN importmap) | Scene graph, material system, post-processing chain, PMREM environment probe. | Reimplementing a WebGL2 scene graph and PBR material pipeline would be weeks of work with no payoff. The importmap lets the browser resolve one dependency by URL, so the repository still stays a single file. |
+
+### Why one file and no build
+
+The deliverable is a scene you can send someone. Adding a bundler would mean a `node_modules` tree, a build artifact and a stale-dist problem — for 170 KB of code. Keeping it single-file means double-clicking it works, and every line in the repository is the line that runs.
+
+---
+
 ## 🚀 Stack
 
 | Layer | Choice |
