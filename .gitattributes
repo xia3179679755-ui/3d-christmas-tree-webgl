@@ -1,0 +1,4 @@
+# 语言统计规则：本仓库是零构建的单文件 WebGL 场景。
+# index.html 内含 HTML/CSS/GLSL/ES Module，作为一体化产物，HTML 即主语言。
+
+index.html          linguist-language=HTML
